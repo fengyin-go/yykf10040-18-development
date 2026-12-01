@@ -71,6 +71,41 @@ npm run dev
 | 整改记录 | `rectify` | 整改记录 | 整改事项、责任班组、整改期限 |
 | 竣工移交 | `completion` | 竣工移交 | 移交项目、移交日期、接收单位 |
 
+## 钢筋证书 C19/G8 专项工作流
+
+除 18 个通用模块外，工作台新增“钢筋证书回执”页面（前端路由 `/rebar-certificates`，导航项位于“钢筋验收”之后）和 `/api/rebar-certificates` 专用接口，固化以下业务规则：
+
+- 上传 C19 钢筋证书清单/炉批报告文件；原文件按 SHA-256 幂等，重复上传沿用原导入回执。
+- 导入回执分列“已签发原件”和“仅有数量、编号的待补行”；报告身份按炉批、清单、项目、编号、版本共同确定，邻炉批同号报告独立。
+- G8 按证书导入回执领用 R9/C19 报告并登记分项核证；G8 只接受 R9/C19 的有效原件。
+- 弯曲 V1 作废后保留历史；弯曲 V2 签发联可由核证员当面验签并登记原件编号、炉批和验签时间。
+- 副联未归档不阻止以当面验签签发联办理一次监理签验；签验回执保存当时两项证据快照。
+- 副联迟到后按原签发编号归档，同步副联签发编号和实际收件时间；当前取证列表把 G8 原验签时间与副联实收情况分开显示，不回溯改写已完成的签验回执。
+- G8 重复签验返回 409；缺少可用证据时可生成退回检测报告的复核任务。
+
+可直接运行端到端场景（使用标准库，无需额外依赖）：
+
+```bash
+# 终端 1：启动后端
+cd backend
+REBAR_CERTIFICATE_STATE=runtime/rebar_certificate_c19.json \
+WORKBENCH_DB=runtime/workbench_c19.sqlite3 \
+./.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+# 终端 2：执行 R9/C19 场景并生成 verification/c19/run-report.md
+cd /workspace
+python3 scripts/run_c19_scenario.py \
+  --base-url http://127.0.0.1:8000 \
+  --fixture-dir scenario/c19 \
+  --output-dir verification/c19
+
+# 回归测试
+cd backend
+PYTHONPATH=. ./.venv/bin/python -m unittest discover -s tests -v
+```
+
+前端开发服务器默认把 `/api` 代理到 `http://127.0.0.1:8000`；若后端使用其他端口，可用 `VITE_PROXY_TARGET=http://127.0.0.1:8011 npm run dev` 覆盖。
+
 ## 约定
 
 - 全部模块共享`frontend/src/views/WorkbenchView.vue|tsx`和一套资源路由。

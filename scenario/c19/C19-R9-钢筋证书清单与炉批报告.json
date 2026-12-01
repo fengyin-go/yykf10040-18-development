@@ -1,0 +1,108 @@
+{
+  "kind": "rebar_certificate_import_package",
+  "file_name": "C19-R9-钢筋证书清单与炉批报告.json",
+  "operator": "检测员 周敏",
+  "uploaded_at": "2026-12-01T08:45:00+08:00",
+  "list": {
+    "list_code": "C19",
+    "furnace_batch": "R9",
+    "title": "R9炉批 C19 钢筋证书清单",
+    "material": "HRB400E 热轧带肋钢筋"
+  },
+  "rows": [
+    {
+      "line_no": 1,
+      "item": "拉伸",
+      "spec": "HRB400E Φ20",
+      "quantity": "18.60 t",
+      "certificate_no": "C19-LS-01",
+      "report": {
+        "report_id": "RP-R9-C19-T-V1",
+        "report_no": "BG-C19-L-2026-001",
+        "report_code": "C19-L",
+        "issue_version": "V1",
+        "item": "拉伸",
+        "spec": "HRB400E Φ20",
+        "furnace_batch": "R9",
+        "list_code": "C19",
+        "conclusion": "合格",
+        "result_summary": "屈服强度、抗拉强度、断后伸长率均符合标准要求",
+        "issuer": "市建工检测试验室",
+        "issued_at": "2026-11-30T16:20:00+08:00",
+        "status": "有效",
+        "copies": [
+          {
+            "copy_type": "签发联",
+            "copy_no": "BG-C19-L-2026-001/V1",
+            "status": "已签发",
+            "issued_at": "2026-11-30T16:20:00+08:00"
+          },
+          {
+            "copy_type": "副联",
+            "copy_no": "FL-BG-C19-L-2026-001-V1",
+            "counterpart_issue_no": "FL-BG-C19-L-2026-001-V1",
+            "issue_no": "BG-C19-L-2026-001/V1",
+            "status": "已归档",
+            "actual_received_at": "2026-12-01T08:10:00+08:00",
+            "archived_at": "2026-12-01T08:20:00+08:00",
+            "archived_by": "检测报告归档员 何芹"
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 2,
+      "item": "弯曲",
+      "spec": "HRB400E Φ20",
+      "quantity": "18.60 t",
+      "certificate_no": "C19-WQ-01",
+      "report": {
+        "report_id": "RP-R9-C19-B-V1",
+        "report_no": "BG-C19-W-2026-001",
+        "report_code": "C19-W",
+        "issue_version": "V1",
+        "item": "弯曲",
+        "spec": "HRB400E Φ20",
+        "furnace_batch": "R9",
+        "list_code": "C19",
+        "conclusion": "合格",
+        "result_summary": "冷弯试验结果符合要求（该 V1 随后因标识复核被作废）",
+        "issuer": "市建工检测试验室",
+        "issued_at": "2026-11-30T16:35:00+08:00",
+        "status": "有效",
+        "copies": [
+          {
+            "copy_type": "签发联",
+            "copy_no": "BG-C19-W-2026-001/V1",
+            "status": "已签发",
+            "issued_at": "2026-11-30T16:35:00+08:00"
+          },
+          {
+            "copy_type": "副联",
+            "copy_no": "FL-BG-C19-W-2026-001-V1",
+            "counterpart_issue_no": "FL-BG-C19-W-2026-001-V1",
+            "issue_no": "BG-C19-W-2026-001/V1",
+            "status": "已归档",
+            "actual_received_at": "2026-12-01T08:12:00+08:00",
+            "archived_at": "2026-12-01T08:22:00+08:00",
+            "archived_by": "检测报告归档员 何芹"
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 3,
+      "item": "拉伸",
+      "spec": "HRB400E Φ16",
+      "quantity": "6.40 t",
+      "certificate_no": "C19-LS-02"
+    },
+    {
+      "line_no": 4,
+      "item": "弯曲",
+      "spec": "HRB400E Φ16",
+      "quantity": "6.40 t",
+      "certificate_no": "C19-WQ-02"
+    }
+  ]
+}

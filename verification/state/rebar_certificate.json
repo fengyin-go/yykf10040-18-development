@@ -1,0 +1,973 @@
+{
+  "version": 1,
+  "created_at": "2026-12-01T23:19:11+00:00",
+  "counters": {
+    "receipt": 2,
+    "report": 0,
+    "g8": 1,
+    "sign": 1,
+    "task": 1
+  },
+  "file_index": {
+    "2f708ac6237836e627c1627e232bbcb19513bb2bf62a3b691f5f5aa012f4791e": "CIR-20261201-001",
+    "4b3fcaa65472ca62ca5d1aea8c80512a0a32c4b55a1edf321d86f79c6417c4af": "CIR-20261201-002"
+  },
+  "lists": {
+    "C19": {
+      "list_code": "C19",
+      "furnace_batch": "R9",
+      "title": "R9炉批 C19 钢筋证书清单",
+      "source_receipt_no": "CIR-20261201-001",
+      "updated_at": "2026-12-01T08:45:00+08:00",
+      "rows": [
+        {
+          "line_no": 1,
+          "list_code": "C19",
+          "furnace_batch": "R9",
+          "item": "拉伸",
+          "spec": "HRB400E Φ20",
+          "quantity": "18.60 t",
+          "certificate_no": "C19-LS-01",
+          "status": "已签发原件",
+          "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json",
+          "report_id": "RP-R9-C19-T-V1",
+          "report_no": "BG-C19-L-2026-001",
+          "issue_version": "V1"
+        },
+        {
+          "line_no": 2,
+          "list_code": "C19",
+          "furnace_batch": "R9",
+          "item": "弯曲",
+          "spec": "HRB400E Φ20",
+          "quantity": "18.60 t",
+          "certificate_no": "C19-WQ-01",
+          "status": "已签发原件",
+          "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json",
+          "report_id": "RP-R9-C19-B-V1",
+          "report_no": "BG-C19-W-2026-001",
+          "issue_version": "V1"
+        },
+        {
+          "line_no": 3,
+          "list_code": "C19",
+          "furnace_batch": "R9",
+          "item": "拉伸",
+          "spec": "HRB400E Φ16",
+          "quantity": "6.40 t",
+          "certificate_no": "C19-LS-02",
+          "status": "仅清单待补",
+          "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json"
+        },
+        {
+          "line_no": 4,
+          "list_code": "C19",
+          "furnace_batch": "R9",
+          "item": "弯曲",
+          "spec": "HRB400E Φ16",
+          "quantity": "6.40 t",
+          "certificate_no": "C19-WQ-02",
+          "status": "仅清单待补",
+          "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json"
+        }
+      ]
+    },
+    "C20": {
+      "list_code": "C20",
+      "furnace_batch": "R10",
+      "title": "R10炉批 C20 钢筋证书清单（同号报告独立性试验）",
+      "source_receipt_no": "CIR-20261201-002",
+      "updated_at": "2026-12-01T09:05:00+08:00",
+      "rows": [
+        {
+          "line_no": 1,
+          "list_code": "C20",
+          "furnace_batch": "R10",
+          "item": "弯曲",
+          "spec": "HRB400E Φ20",
+          "quantity": "12.00 t",
+          "certificate_no": "C20-WQ-01",
+          "status": "已签发原件",
+          "source_file_name": "R10-邻炉批同号弯曲报告.json",
+          "report_id": "RP-R10-C20-B-V1",
+          "report_no": "BG-C19-W-2026-001",
+          "issue_version": "V1"
+        }
+      ]
+    }
+  },
+  "list_rows": {
+    "C19:1": {
+      "line_no": 1,
+      "list_code": "C19",
+      "furnace_batch": "R9",
+      "item": "拉伸",
+      "spec": "HRB400E Φ20",
+      "quantity": "18.60 t",
+      "certificate_no": "C19-LS-01",
+      "status": "已签发原件",
+      "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json",
+      "report_id": "RP-R9-C19-T-V1",
+      "report_no": "BG-C19-L-2026-001",
+      "issue_version": "V1"
+    },
+    "C19:2": {
+      "line_no": 2,
+      "list_code": "C19",
+      "furnace_batch": "R9",
+      "item": "弯曲",
+      "spec": "HRB400E Φ20",
+      "quantity": "18.60 t",
+      "certificate_no": "C19-WQ-01",
+      "status": "已签发原件",
+      "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json",
+      "report_id": "RP-R9-C19-B-V1",
+      "report_no": "BG-C19-W-2026-001",
+      "issue_version": "V1"
+    },
+    "C19:3": {
+      "line_no": 3,
+      "list_code": "C19",
+      "furnace_batch": "R9",
+      "item": "拉伸",
+      "spec": "HRB400E Φ16",
+      "quantity": "6.40 t",
+      "certificate_no": "C19-LS-02",
+      "status": "仅清单待补",
+      "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json"
+    },
+    "C19:4": {
+      "line_no": 4,
+      "list_code": "C19",
+      "furnace_batch": "R9",
+      "item": "弯曲",
+      "spec": "HRB400E Φ16",
+      "quantity": "6.40 t",
+      "certificate_no": "C19-WQ-02",
+      "status": "仅清单待补",
+      "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json"
+    },
+    "C20:1": {
+      "line_no": 1,
+      "list_code": "C20",
+      "furnace_batch": "R10",
+      "item": "弯曲",
+      "spec": "HRB400E Φ20",
+      "quantity": "12.00 t",
+      "certificate_no": "C20-WQ-01",
+      "status": "已签发原件",
+      "source_file_name": "R10-邻炉批同号弯曲报告.json",
+      "report_id": "RP-R10-C20-B-V1",
+      "report_no": "BG-C19-W-2026-001",
+      "issue_version": "V1"
+    }
+  },
+  "receipts": {
+    "CIR-20261201-001": {
+      "receipt_no": "CIR-20261201-001",
+      "list_code": "C19",
+      "furnace_batch": "R9",
+      "title": "R9炉批 C19 钢筋证书清单",
+      "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json",
+      "source_sha256": "2f708ac6237836e627c1627e232bbcb19513bb2bf62a3b691f5f5aa012f4791e",
+      "operator": "检测员 周敏",
+      "uploaded_at": "2026-12-01T08:45:00+08:00",
+      "status": "已回执",
+      "message": "证书清单已上传，炉批报告已导入；可按本回执领用 C19 对应报告",
+      "issued_report_ids": [
+        "RP-R9-C19-T-V1",
+        "RP-R9-C19-B-V1",
+        "RP-R9-C19-B-V2"
+      ],
+      "pending_list_rows": [
+        {
+          "line_no": 3,
+          "list_code": "C19",
+          "furnace_batch": "R9",
+          "item": "拉伸",
+          "spec": "HRB400E Φ16",
+          "quantity": "6.40 t",
+          "certificate_no": "C19-LS-02",
+          "status": "仅清单待补",
+          "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json"
+        },
+        {
+          "line_no": 4,
+          "list_code": "C19",
+          "furnace_batch": "R9",
+          "item": "弯曲",
+          "spec": "HRB400E Φ16",
+          "quantity": "6.40 t",
+          "certificate_no": "C19-WQ-02",
+          "status": "仅清单待补",
+          "source_file_name": "C19-R9-钢筋证书清单与炉批报告.json"
+        }
+      ],
+      "import_lines": [
+        {
+          "line_no": 1,
+          "kind": "issued_original",
+          "item": "拉伸",
+          "report_id": "RP-R9-C19-T-V1",
+          "report_no": "BG-C19-L-2026-001",
+          "issue_version": "V1",
+          "furnace_batch": "R9",
+          "status": "有效"
+        },
+        {
+          "line_no": 2,
+          "kind": "issued_original",
+          "item": "弯曲",
+          "report_id": "RP-R9-C19-B-V1",
+          "report_no": "BG-C19-W-2026-001",
+          "issue_version": "V1",
+          "furnace_batch": "R9",
+          "status": "有效"
+        },
+        {
+          "line_no": 3,
+          "kind": "list_only_pending",
+          "item": "拉伸",
+          "certificate_no": "C19-LS-02",
+          "quantity": "6.40 t",
+          "status": "待补签发原件"
+        },
+        {
+          "line_no": 4,
+          "kind": "list_only_pending",
+          "item": "弯曲",
+          "certificate_no": "C19-WQ-02",
+          "quantity": "6.40 t",
+          "status": "待补签发原件"
+        },
+        {
+          "line_no": "G8-G8-弯曲",
+          "kind": "issued_original_replacement",
+          "item": "弯曲",
+          "report_id": "RP-R9-C19-B-V2",
+          "report_no": "BG-C19-W-2026-001",
+          "issue_version": "V2",
+          "furnace_batch": "R9",
+          "status": "有效",
+          "source": "G8 当面验签登记"
+        }
+      ],
+      "duplicate_upload_count": 1,
+      "summary": {
+        "total_rows": 4,
+        "issued_original_count": 3,
+        "pending_list_row_count": 2,
+        "split": "已签发原件 / 仅有数量与编号的待补行",
+        "replacement_count": 1
+      }
+    },
+    "CIR-20261201-002": {
+      "receipt_no": "CIR-20261201-002",
+      "list_code": "C20",
+      "furnace_batch": "R10",
+      "title": "R10炉批 C20 钢筋证书清单（同号报告独立性试验）",
+      "source_file_name": "R10-邻炉批同号弯曲报告.json",
+      "source_sha256": "4b3fcaa65472ca62ca5d1aea8c80512a0a32c4b55a1edf321d86f79c6417c4af",
+      "operator": "检测员 周敏",
+      "uploaded_at": "2026-12-01T09:05:00+08:00",
+      "status": "已回执",
+      "message": "证书清单已上传，炉批报告已导入；可按本回执领用 C19 对应报告",
+      "issued_report_ids": [
+        "RP-R10-C20-B-V1"
+      ],
+      "pending_list_rows": [],
+      "import_lines": [
+        {
+          "line_no": 1,
+          "kind": "issued_original",
+          "item": "弯曲",
+          "report_id": "RP-R10-C20-B-V1",
+          "report_no": "BG-C19-W-2026-001",
+          "issue_version": "V1",
+          "furnace_batch": "R10",
+          "status": "有效"
+        }
+      ],
+      "duplicate_upload_count": 0,
+      "summary": {
+        "total_rows": 1,
+        "issued_original_count": 1,
+        "pending_list_row_count": 0,
+        "split": "已签发原件 / 仅有数量与编号的待补行"
+      }
+    }
+  },
+  "reports": {
+    "RP-R9-C19-T-V1": {
+      "id": "RP-R9-C19-T-V1",
+      "report_no": "BG-C19-L-2026-001",
+      "report_code": "C19-L",
+      "issue_version": "V1",
+      "item": "拉伸",
+      "spec": "HRB400E Φ20",
+      "furnace_batch": "R9",
+      "list_code": "C19",
+      "conclusion": "合格",
+      "result_summary": "屈服强度、抗拉强度、断后伸长率均符合标准要求",
+      "issuer": "市建工检测试验室",
+      "issued_at": "2026-11-30T16:20:00+08:00",
+      "status": "有效",
+      "voided_at": null,
+      "void_reason": null,
+      "void_operator": null,
+      "copies": {
+        "签发联": {
+          "copy_type": "签发联",
+          "copy_no": "BG-C19-L-2026-001/V1",
+          "status": "已签发",
+          "issued_at": "2026-11-30T16:20:00+08:00",
+          "actual_received_at": null,
+          "archived_at": null,
+          "archived_by": null,
+          "archive_location": null,
+          "counterpart_issue_no": null,
+          "note": null
+        },
+        "副联": {
+          "copy_type": "副联",
+          "copy_no": "FL-BG-C19-L-2026-001-V1",
+          "status": "已归档",
+          "issued_at": "2026-11-30T16:20:00+08:00",
+          "actual_received_at": "2026-12-01T08:10:00+08:00",
+          "archived_at": "2026-12-01T08:20:00+08:00",
+          "archived_by": "检测报告归档员 何芹",
+          "archive_location": null,
+          "counterpart_issue_no": "FL-BG-C19-L-2026-001-V1",
+          "note": null
+        }
+      },
+      "archive_sync": null,
+      "source_receipt_no": "CIR-20261201-001",
+      "source_file": "C19-R9-钢筋证书清单与炉批报告.json",
+      "imported_at": "2026-12-01T08:45:00+08:00",
+      "updated_at": "2026-12-01T08:45:00+08:00",
+      "history": [
+        {
+          "at": "2026-12-01T08:45:00+08:00",
+          "action": "导入/登记",
+          "receipt_no": "CIR-20261201-001",
+          "source_file": "C19-R9-钢筋证书清单与炉批报告.json",
+          "message": "炉批报告进入证书工作流"
+        }
+      ],
+      "verification": {
+        "g8_no": "G8",
+        "verifier": "核证员 顾明",
+        "verified_at": "2026-12-01T09:35:00+08:00",
+        "original_document_no": "BG-C19-L-2026-001/V1"
+      }
+    },
+    "RP-R9-C19-B-V1": {
+      "id": "RP-R9-C19-B-V1",
+      "report_no": "BG-C19-W-2026-001",
+      "report_code": "C19-W",
+      "issue_version": "V1",
+      "item": "弯曲",
+      "spec": "HRB400E Φ20",
+      "furnace_batch": "R9",
+      "list_code": "C19",
+      "conclusion": "合格",
+      "result_summary": "冷弯试验结果符合要求（该 V1 随后因标识复核被作废）",
+      "issuer": "市建工检测试验室",
+      "issued_at": "2026-11-30T16:35:00+08:00",
+      "status": "已作废",
+      "voided_at": "2026-12-01T10:15:00+08:00",
+      "void_reason": "弯曲 V1 复核作废，不得作为 R9/C19 本次钢筋验收依据",
+      "void_operator": "检测报告复核员 韩松",
+      "copies": {
+        "签发联": {
+          "copy_type": "签发联",
+          "copy_no": "BG-C19-W-2026-001/V1",
+          "status": "已签发",
+          "issued_at": "2026-11-30T16:35:00+08:00",
+          "actual_received_at": null,
+          "archived_at": null,
+          "archived_by": null,
+          "archive_location": null,
+          "counterpart_issue_no": null,
+          "note": null
+        },
+        "副联": {
+          "copy_type": "副联",
+          "copy_no": "FL-BG-C19-W-2026-001-V1",
+          "status": "已归档",
+          "issued_at": "2026-11-30T16:35:00+08:00",
+          "actual_received_at": "2026-12-01T08:12:00+08:00",
+          "archived_at": "2026-12-01T08:22:00+08:00",
+          "archived_by": "检测报告归档员 何芹",
+          "archive_location": null,
+          "counterpart_issue_no": "FL-BG-C19-W-2026-001-V1",
+          "note": null
+        }
+      },
+      "archive_sync": null,
+      "source_receipt_no": "CIR-20261201-001",
+      "source_file": "C19-R9-钢筋证书清单与炉批报告.json",
+      "imported_at": "2026-12-01T08:45:00+08:00",
+      "updated_at": "2026-12-01T10:15:00+08:00",
+      "history": [
+        {
+          "at": "2026-12-01T08:45:00+08:00",
+          "action": "导入/登记",
+          "receipt_no": "CIR-20261201-001",
+          "source_file": "C19-R9-钢筋证书清单与炉批报告.json",
+          "message": "炉批报告进入证书工作流"
+        },
+        {
+          "at": "2026-12-01T10:15:00+08:00",
+          "action": "作废",
+          "operator": "检测报告复核员 韩松",
+          "message": "弯曲 V1 复核作废，不得作为 R9/C19 本次钢筋验收依据"
+        }
+      ],
+      "verification": {
+        "g8_no": "G8",
+        "verifier": "核证员 顾明",
+        "verified_at": "2026-12-01T09:50:00+08:00",
+        "original_document_no": "BG-C19-W-2026-001/V1"
+      }
+    },
+    "RP-R10-C20-B-V1": {
+      "id": "RP-R10-C20-B-V1",
+      "report_no": "BG-C19-W-2026-001",
+      "report_code": "C19-W",
+      "issue_version": "V1",
+      "item": "弯曲",
+      "spec": "HRB400E Φ20",
+      "furnace_batch": "R10",
+      "list_code": "C20",
+      "conclusion": "合格",
+      "result_summary": "R10 炉批冷弯试验合格；与 R9 同号但不是同一炉批报告",
+      "issuer": "市建工检测试验室",
+      "issued_at": "2026-12-01T09:00:00+08:00",
+      "status": "有效",
+      "voided_at": null,
+      "void_reason": null,
+      "void_operator": null,
+      "copies": {
+        "签发联": {
+          "copy_type": "签发联",
+          "copy_no": "BG-C19-W-2026-001/V1-R10",
+          "status": "已签发",
+          "issued_at": "2026-12-01T09:00:00+08:00",
+          "actual_received_at": null,
+          "archived_at": null,
+          "archived_by": null,
+          "archive_location": null,
+          "counterpart_issue_no": null,
+          "note": null
+        },
+        "副联": {
+          "copy_type": "副联",
+          "copy_no": "FL-R10-BG-C19-W-2026-001-V1",
+          "status": "已归档",
+          "issued_at": "2026-12-01T09:00:00+08:00",
+          "actual_received_at": "2026-12-01T12:40:00+08:00",
+          "archived_at": "2026-12-01T23:19:17+00:00",
+          "archived_by": "检测报告归档员 何芹",
+          "archive_location": "检测报告档案室",
+          "counterpart_issue_no": "FL-R10-BG-C19-W-2026-001-V1",
+          "note": "邻炉批 R10 的同号副联另行归档，不进入 G8/R9",
+          "issue_no": "BG-C19-W-2026-001/V1"
+        }
+      },
+      "archive_sync": {
+        "report_id": "RP-R10-C20-B-V1",
+        "original_issue_no": "BG-C19-W-2026-001/V1",
+        "report_no": "BG-C19-W-2026-001",
+        "issue_version": "V1",
+        "counterpart_issue_no": "FL-R10-BG-C19-W-2026-001-V1",
+        "actual_received_at": "2026-12-01T12:40:00+08:00",
+        "archived_at": "2026-12-01T23:19:17+00:00",
+        "synced_at": "2026-12-01T23:19:17+00:00"
+      },
+      "source_receipt_no": "CIR-20261201-002",
+      "source_file": "R10-邻炉批同号弯曲报告.json",
+      "imported_at": "2026-12-01T09:05:00+08:00",
+      "updated_at": "2026-12-01T23:19:17+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T09:05:00+08:00",
+          "action": "导入/登记",
+          "receipt_no": "CIR-20261201-002",
+          "source_file": "R10-邻炉批同号弯曲报告.json",
+          "message": "炉批报告进入证书工作流"
+        },
+        {
+          "at": "2026-12-01T23:19:17+00:00",
+          "action": "副联归档",
+          "counterpart_issue_no": "FL-R10-BG-C19-W-2026-001-V1",
+          "actual_received_at": "2026-12-01T12:40:00+08:00",
+          "message": "检测报告归档数据同步副联签发编号和实际收件时间"
+        }
+      ]
+    },
+    "RP-R9-C19-B-V2": {
+      "id": "RP-R9-C19-B-V2",
+      "report_no": "BG-C19-W-2026-001",
+      "report_code": "C19-W",
+      "issue_version": "V2",
+      "item": "弯曲",
+      "spec": "HRB400E Φ20",
+      "furnace_batch": "R9",
+      "list_code": "C19",
+      "conclusion": "合格",
+      "result_summary": "换发 V2：弯曲试验合格，签名与印章当面核验相符",
+      "issuer": "市建工检测试验室",
+      "issued_at": "2026-12-01T10:28:00+08:00",
+      "status": "有效",
+      "voided_at": null,
+      "void_reason": null,
+      "void_operator": null,
+      "copies": {
+        "签发联": {
+          "copy_type": "签发联",
+          "copy_no": "BG-C19-W-2026-001/V2",
+          "status": "现场验签留存",
+          "issued_at": "2026-12-01T10:28:00+08:00",
+          "actual_received_at": null,
+          "archived_at": null,
+          "archived_by": null,
+          "archive_location": null,
+          "counterpart_issue_no": null,
+          "note": null,
+          "g8_no": "G8",
+          "face_verifier": "核证员 顾明",
+          "face_verified_at": "2026-12-01T10:42:00+08:00"
+        },
+        "副联": {
+          "copy_type": "副联",
+          "copy_no": "FL-BG-C19-W-2026-001-V2",
+          "status": "已归档",
+          "issued_at": "2026-12-01T10:28:00+08:00",
+          "actual_received_at": "2026-12-01T14:32:00+08:00",
+          "archived_at": "2026-12-01T23:19:17+00:00",
+          "archived_by": "检测报告归档员 何芹",
+          "archive_location": "检测报告档案室",
+          "counterpart_issue_no": "FL-BG-C19-W-2026-001-V2",
+          "note": "归档副联迟到；按原签发编号 BG-C19-W-2026-001/V2 归档并同步收件时间",
+          "issue_no": "BG-C19-W-2026-001/V2"
+        }
+      },
+      "archive_sync": {
+        "report_id": "RP-R9-C19-B-V2",
+        "original_issue_no": "BG-C19-W-2026-001/V2",
+        "report_no": "BG-C19-W-2026-001",
+        "issue_version": "V2",
+        "counterpart_issue_no": "FL-BG-C19-W-2026-001-V2",
+        "actual_received_at": "2026-12-01T14:32:00+08:00",
+        "archived_at": "2026-12-01T23:19:17+00:00",
+        "synced_at": "2026-12-01T23:19:17+00:00"
+      },
+      "source_receipt_no": "CIR-20261201-001",
+      "source_file": "G8 当面验签签发联",
+      "imported_at": "2026-12-01T10:42:00+08:00",
+      "updated_at": "2026-12-01T23:19:17+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T10:42:00+08:00",
+          "action": "导入/登记",
+          "receipt_no": "CIR-20261201-001",
+          "source_file": "G8 当面验签签发联",
+          "message": "炉批报告进入证书工作流"
+        },
+        {
+          "at": "2026-12-01T23:19:17+00:00",
+          "action": "副联归档",
+          "counterpart_issue_no": "FL-BG-C19-W-2026-001-V2",
+          "actual_received_at": "2026-12-01T14:32:00+08:00",
+          "message": "检测报告归档数据同步副联签发编号和实际收件时间"
+        }
+      ]
+    }
+  },
+  "g8_orders": {
+    "G8": {
+      "g8_no": "G8",
+      "title": "R9/C19 钢筋分项核证单",
+      "batch_no": "R9",
+      "list_code": "C19",
+      "receipt_no": "CIR-20261201-001",
+      "acceptance_part": "R9 炉批 C19 清单 HRB400E Φ20 钢筋验收部位",
+      "operator": "钢筋验收员 许岩",
+      "status": "已签验",
+      "created_at": "2026-12-01T09:20:00+08:00",
+      "updated_at": "2026-12-01T23:19:17+00:00",
+      "items": [
+        {
+          "item": "拉伸",
+          "required": true,
+          "status": "已核证",
+          "evidence": {
+            "evidence_id": "GE-G8-拉伸-V1",
+            "item": "拉伸",
+            "channel": "ORIGINAL_VERIFIED",
+            "evidence_kind": "原件已核证",
+            "report_id": "RP-R9-C19-T-V1",
+            "report_no": "BG-C19-L-2026-001",
+            "report_code": "C19-L",
+            "issue_version": "V1",
+            "furnace_batch": "R9",
+            "list_code": "C19",
+            "original_document_no": "BG-C19-L-2026-001/V1",
+            "copy_type": "签发联",
+            "verifier": "核证员 顾明",
+            "verified_at": "2026-12-01T09:35:00+08:00",
+            "registered_at": "2026-12-01T23:19:17+00:00",
+            "verification_result": "原件核证合格",
+            "note": "拉伸 V1 的原件已核证"
+          },
+          "history": [],
+          "updated_at": "2026-12-01T23:19:17+00:00"
+        },
+        {
+          "item": "弯曲",
+          "required": true,
+          "status": "已核证",
+          "evidence": {
+            "evidence_id": "GE-G8-弯曲-V2",
+            "item": "弯曲",
+            "channel": "FACE_SIGNED_COPY",
+            "evidence_kind": "已当面验签的已签发原件（签发联）",
+            "report_id": "RP-R9-C19-B-V2",
+            "report_no": "BG-C19-W-2026-001",
+            "report_code": "C19-W",
+            "issue_version": "V2",
+            "furnace_batch": "R9",
+            "list_code": "C19",
+            "original_document_no": "BG-C19-W-2026-001/V2",
+            "copy_type": "签发联",
+            "verifier": "核证员 顾明",
+            "verified_at": "2026-12-01T10:42:00+08:00",
+            "face_verified_at": "2026-12-01T10:42:00+08:00",
+            "registered_at": "2026-12-01T23:19:17+00:00",
+            "verification_result": "当面验签相符",
+            "face_checks": {
+              "signature": "相符",
+              "seal": "相符",
+              "document_no": "BG-C19-W-2026-001/V2"
+            },
+            "note": "送检员从试验室带来已签发弯曲 V2 签发联，核证员当面验签并登记原件编号、炉批和验签时间"
+          },
+          "history": [
+            {
+              "at": "2026-12-01T23:19:17+00:00",
+              "action": "evidence_replaced",
+              "previous": {
+                "evidence_id": "GE-G8-弯曲-V1",
+                "item": "弯曲",
+                "channel": "ORIGINAL_VERIFIED",
+                "evidence_kind": "原件已核证",
+                "report_id": "RP-R9-C19-B-V1",
+                "report_no": "BG-C19-W-2026-001",
+                "report_code": "C19-W",
+                "issue_version": "V1",
+                "furnace_batch": "R9",
+                "list_code": "C19",
+                "original_document_no": "BG-C19-W-2026-001/V1",
+                "copy_type": "签发联",
+                "verifier": "核证员 顾明",
+                "verified_at": "2026-12-01T09:50:00+08:00",
+                "registered_at": "2026-12-01T23:19:17+00:00",
+                "verification_result": "原件核证合格",
+                "note": "弯曲 V1 提交分项核证，随后被检测报告作废"
+              }
+            }
+          ],
+          "updated_at": "2026-12-01T23:19:17+00:00"
+        }
+      ],
+      "last_returned_at": "2026-12-01T10:22:00+08:00",
+      "sign_receipt_no": "G8-SIGN-R9-C19-001",
+      "signed_at": "2026-12-01T11:05:00+08:00",
+      "supervisor": "监理工程师 沈砚",
+      "batch_disposition": "允许交用"
+    }
+  },
+  "sign_receipts": {
+    "G8-SIGN-R9-C19-001": {
+      "sign_receipt_no": "G8-SIGN-R9-C19-001",
+      "g8_no": "G8",
+      "batch_no": "R9",
+      "list_code": "C19",
+      "certificate_receipt_no": "CIR-20261201-001",
+      "supervisor": "监理工程师 沈砚",
+      "signed_at": "2026-12-01T11:05:00+08:00",
+      "basis": "FACE_SIGNED_COPY",
+      "basis_label": "当面验签签发联（副联归档可后补）",
+      "decision": "分项核证齐备，同意本次钢筋验收签验，本批钢筋可按计划交用",
+      "batch_usable": true,
+      "batch_disposition": "允许交用",
+      "evidence_count": 2,
+      "evidences": [
+        {
+          "item": "拉伸",
+          "required": true,
+          "evidence_id": "GE-G8-拉伸-V1",
+          "channel": "ORIGINAL_VERIFIED",
+          "evidence_kind": "原件已核证",
+          "report_id": "RP-R9-C19-T-V1",
+          "report_no": "BG-C19-L-2026-001",
+          "report_code": "C19-L",
+          "issue_version": "V1",
+          "furnace_batch": "R9",
+          "list_code": "C19",
+          "original_document_no": "BG-C19-L-2026-001/V1",
+          "copy_type": "签发联",
+          "g8_original_verification": {
+            "verifier": "核证员 顾明",
+            "verified_at": "2026-12-01T09:35:00+08:00",
+            "registered_at": "2026-12-01T23:19:17+00:00",
+            "result": "原件核证合格"
+          },
+          "counterpart_at_sign": {
+            "copy_type": "副联",
+            "status": "已归档",
+            "issue_no": "BG-C19-L-2026-001/V1",
+            "counterpart_issue_no": "FL-BG-C19-L-2026-001-V1",
+            "actual_received_at": "2026-12-01T08:10:00+08:00",
+            "archived_at": "2026-12-01T08:20:00+08:00",
+            "archived_by": "检测报告归档员 何芹"
+          },
+          "conclusion": "合格",
+          "report_status_at_sign": "有效",
+          "signed_at": "2026-12-01T11:05:00+08:00"
+        },
+        {
+          "item": "弯曲",
+          "required": true,
+          "evidence_id": "GE-G8-弯曲-V2",
+          "channel": "FACE_SIGNED_COPY",
+          "evidence_kind": "已当面验签的已签发原件（签发联）",
+          "report_id": "RP-R9-C19-B-V2",
+          "report_no": "BG-C19-W-2026-001",
+          "report_code": "C19-W",
+          "issue_version": "V2",
+          "furnace_batch": "R9",
+          "list_code": "C19",
+          "original_document_no": "BG-C19-W-2026-001/V2",
+          "copy_type": "签发联",
+          "g8_original_verification": {
+            "verifier": "核证员 顾明",
+            "verified_at": "2026-12-01T10:42:00+08:00",
+            "registered_at": "2026-12-01T23:19:17+00:00",
+            "result": "当面验签相符"
+          },
+          "counterpart_at_sign": {
+            "copy_type": "副联",
+            "status": "待归档",
+            "issue_no": "BG-C19-W-2026-001/V2",
+            "counterpart_issue_no": "FL-BG-C19-W-2026-001-V2",
+            "actual_received_at": null,
+            "archived_at": null,
+            "archived_by": null
+          },
+          "conclusion": "合格",
+          "report_status_at_sign": "有效",
+          "signed_at": "2026-12-01T11:05:00+08:00"
+        }
+      ],
+      "counterpart_state_at_sign": {
+        "拉伸": "已归档",
+        "弯曲": "待归档"
+      },
+      "voided_history_retained": [
+        {
+          "report_id": "RP-R9-C19-B-V1",
+          "report_no": "BG-C19-W-2026-001",
+          "issue_version": "V1",
+          "furnace_batch": "R9",
+          "list_code": "C19",
+          "voided_at": "2026-12-01T10:15:00+08:00",
+          "void_reason": "弯曲 V1 复核作废，不得作为 R9/C19 本次钢筋验收依据",
+          "retained_as": "历史报告，不参与本次签验"
+        }
+      ],
+      "note": "副联尚未归档；工地准许以当面验签原件办理签验，监理仍只从 G8 提交一次",
+      "created_at": "2026-12-01T23:19:17+00:00"
+    }
+  },
+  "review_tasks": [
+    {
+      "task_no": "RT-G8-弯曲-001",
+      "g8_no": "G8",
+      "batch_no": "R9",
+      "list_code": "C19",
+      "item": "弯曲",
+      "status": "已闭环",
+      "reason": "R9/C19 弯曲 V1 已作废，弯曲分项暂无可用证据，送检测报告待复核",
+      "missing_report_ids": [
+        "RP-R9-C19-B-V1"
+      ],
+      "returned_by": "钢筋验收员 许岩",
+      "returned_at": "2026-12-01T10:22:00+08:00",
+      "created_at": "2026-12-01T10:22:00+08:00",
+      "resolved_at": "2026-12-01T23:19:17+00:00",
+      "replacement_report_id": "RP-R9-C19-B-V2",
+      "resolution": "已当面验签的已签发原件（签发联）",
+      "closed_at": "2026-12-01T23:19:17+00:00",
+      "closure": "相符副联已按原签发编号归档"
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "certificate.imported",
+      "message": "证书清单与炉批报告导入并发放回执",
+      "data": {
+        "receipt_no": "CIR-20261201-001",
+        "list_code": "C19",
+        "furnace_batch": "R9",
+        "issued": 2,
+        "pending": 2
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "certificate.duplicate_upload",
+      "message": "原文件重复上传，沿用原导入行回执",
+      "data": {
+        "receipt_no": "CIR-20261201-001",
+        "source_sha256": "2f708ac6237836e627c1627e232bbcb19513bb2bf62a3b691f5f5aa012f4791e",
+        "file_name": "C19-R9-钢筋证书清单与炉批报告.json"
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "certificate.imported",
+      "message": "证书清单与炉批报告导入并发放回执",
+      "data": {
+        "receipt_no": "CIR-20261201-002",
+        "list_code": "C20",
+        "furnace_batch": "R10",
+        "issued": 1,
+        "pending": 0
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "g8.created",
+      "message": "钢筋验收按证书导入回执领用 C19 报告并提交 G8 分项核证",
+      "data": {
+        "g8_no": "G8",
+        "receipt_no": "CIR-20261201-001",
+        "items": [
+          "拉伸",
+          "弯曲"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "g8.evidence_registered",
+      "message": "G8 G8 登记 拉伸 证据：V1 原件已核证",
+      "data": {
+        "g8_no": "G8",
+        "item": "拉伸",
+        "report_id": "RP-R9-C19-T-V1",
+        "channel": "ORIGINAL_VERIFIED",
+        "original_document_no": "BG-C19-L-2026-001/V1",
+        "verified_at": "2026-12-01T09:35:00+08:00"
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "g8.evidence_registered",
+      "message": "G8 G8 登记 弯曲 证据：V1 原件已核证",
+      "data": {
+        "g8_no": "G8",
+        "item": "弯曲",
+        "report_id": "RP-R9-C19-B-V1",
+        "channel": "ORIGINAL_VERIFIED",
+        "original_document_no": "BG-C19-W-2026-001/V1",
+        "verified_at": "2026-12-01T09:50:00+08:00"
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "report.voided",
+      "message": "R9/C19 弯曲 V1 已作废",
+      "data": {
+        "report_id": "RP-R9-C19-B-V1",
+        "reason": "弯曲 V1 复核作废，不得作为 R9/C19 本次钢筋验收依据",
+        "affected_g8": [
+          "G8"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "g8.missing_returned",
+      "message": "弯曲等缺项送回检测报告待复核",
+      "data": {
+        "g8_no": "G8",
+        "tasks": [
+          "RT-G8-弯曲-001"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "g8.evidence_registered",
+      "message": "G8 G8 登记 弯曲 证据：V2 已当面验签的已签发原件（签发联）",
+      "data": {
+        "g8_no": "G8",
+        "item": "弯曲",
+        "report_id": "RP-R9-C19-B-V2",
+        "channel": "FACE_SIGNED_COPY",
+        "original_document_no": "BG-C19-W-2026-001/V2",
+        "verified_at": "2026-12-01T10:42:00+08:00"
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "g8.signed",
+      "message": "监理从 G8 提交签验，回执 G8-SIGN-R9-C19-001 列明 2 项证据",
+      "data": {
+        "g8_no": "G8",
+        "sign_receipt_no": "G8-SIGN-R9-C19-001",
+        "basis": "FACE_SIGNED_COPY",
+        "batch_usable": true
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "report.counterpart_archived",
+      "message": "副联归档并同步签发编号与实际收件时间",
+      "data": {
+        "report_id": "RP-R10-C20-B-V1",
+        "original_issue_no": "BG-C19-W-2026-001/V1",
+        "report_no": "BG-C19-W-2026-001",
+        "issue_version": "V1",
+        "counterpart_issue_no": "FL-R10-BG-C19-W-2026-001-V1",
+        "actual_received_at": "2026-12-01T12:40:00+08:00",
+        "archived_at": "2026-12-01T23:19:17+00:00",
+        "synced_at": "2026-12-01T23:19:17+00:00",
+        "affected_g8": []
+      }
+    },
+    {
+      "at": "2026-12-01T23:19:17+00:00",
+      "kind": "report.counterpart_archived",
+      "message": "副联归档并同步签发编号与实际收件时间",
+      "data": {
+        "report_id": "RP-R9-C19-B-V2",
+        "original_issue_no": "BG-C19-W-2026-001/V2",
+        "report_no": "BG-C19-W-2026-001",
+        "issue_version": "V2",
+        "counterpart_issue_no": "FL-BG-C19-W-2026-001-V2",
+        "actual_received_at": "2026-12-01T14:32:00+08:00",
+        "archived_at": "2026-12-01T23:19:17+00:00",
+        "synced_at": "2026-12-01T23:19:17+00:00",
+        "affected_g8": [
+          "G8"
+        ]
+      }
+    }
+  ]
+}

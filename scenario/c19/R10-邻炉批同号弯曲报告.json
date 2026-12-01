@@ -1,0 +1,52 @@
+{
+  "kind": "rebar_certificate_import_package",
+  "file_name": "R10-邻炉批同号弯曲报告.json",
+  "operator": "检测员 周敏",
+  "uploaded_at": "2026-12-01T09:05:00+08:00",
+  "note": "试用邻炉批 R10 的同号弯曲报告；报告编号与 R9/C19 的 V1 相同，但炉批独立",
+  "list": {
+    "list_code": "C20",
+    "furnace_batch": "R10",
+    "title": "R10炉批 C20 钢筋证书清单（同号报告独立性试验）",
+    "material": "HRB400E 热轧带肋钢筋"
+  },
+  "rows": [
+    {
+      "line_no": 1,
+      "item": "弯曲",
+      "spec": "HRB400E Φ20",
+      "quantity": "12.00 t",
+      "certificate_no": "C20-WQ-01",
+      "report": {
+        "report_id": "RP-R10-C20-B-V1",
+        "report_no": "BG-C19-W-2026-001",
+        "report_code": "C19-W",
+        "issue_version": "V1",
+        "item": "弯曲",
+        "spec": "HRB400E Φ20",
+        "furnace_batch": "R10",
+        "list_code": "C20",
+        "conclusion": "合格",
+        "result_summary": "R10 炉批冷弯试验合格；与 R9 同号但不是同一炉批报告",
+        "issuer": "市建工检测试验室",
+        "issued_at": "2026-12-01T09:00:00+08:00",
+        "status": "有效",
+        "copies": [
+          {
+            "copy_type": "签发联",
+            "copy_no": "BG-C19-W-2026-001/V1-R10",
+            "status": "已签发",
+            "issued_at": "2026-12-01T09:00:00+08:00"
+          },
+          {
+            "copy_type": "副联",
+            "copy_no": "FL-R10-BG-C19-W-2026-001-V1",
+            "counterpart_issue_no": "FL-R10-BG-C19-W-2026-001-V1",
+            "issue_no": "BG-C19-W-2026-001/V1-R10",
+            "status": "待归档"
+          }
+        ]
+      }
+    }
+  ]
+}
